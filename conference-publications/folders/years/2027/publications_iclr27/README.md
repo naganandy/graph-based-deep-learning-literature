@@ -1,4 +1,4 @@
-- [Publications in ICLR 2027](https://openreview.net/group?id=ICLR.cc/2027/Conference)
+# [Publications in ICLR 2027](https://openreview.net/group?id=ICLR.cc/2027/Conference)
 
 # Expressive Power and Generalisation of Graph Neural Networks
 
